@@ -218,7 +218,7 @@
     <div class="voucher-card">
       <img
         id="voucherImg"
-        src="darkovy-poukaz-letenka.jpg"
+        src="poukaz-letenka.jpg"
         alt="Ježíšek 2026 - Rodinný příspěvek na letenku do Prahy pro naši Simonku"
         class="voucher-img"
       />
@@ -229,7 +229,7 @@
     </div>
   </section>
 
-  <audio id="bgMusic" src="Krásné Vánoce Simonko.mp3" preload="auto" loop></audio>
+  <audio id="bgMusic" src="song-vanoce-simonka.mp3" preload="auto" loop></audio>
 
   <script>
     const treeImg = document.getElementById('treeImg');
@@ -257,7 +257,7 @@
     voucherImg.addEventListener('error', () => {
       if (!voucherImg.dataset.encoded) {
         voucherImg.dataset.encoded = '1';
-        voucherImg.src = encodeURI('darkovy-poukaz-letenka.jpg');
+        voucherImg.src = encodeURI('poukaz-letenka.jpg');
       }
     });
 
